@@ -55,11 +55,11 @@
     }
   },
   "CUN_PVR_ow_data": {
-    "323409": {
+    "323441": {
       "cena": 1500,
       "nazwa": "Cancun",
-      "data": "29.11.2026",
-      "flight": "Cancun WAW - CUN 29/11/2026"
+      "data": "02.12.2026",
+      "flight": "Cancun KTW - CUN 02/12/2026"
     }
   },
   "CMB_rt_data": {
@@ -116,11 +116,11 @@
       "data": "30.11.2026",
       "flight": "Ho Chi Minh / Sajgon KTW - SGN 30/11/2026"
     },
-    "287491": {
-      "cena": 1999,
+    "287495": {
+      "cena": 3750,
       "nazwa": "Phu Quoc",
-      "data": "29.11.2026",
-      "flight": "Phu Quoc POZ - PQC 29/11/2026"
+      "data": "06.12.2026",
+      "flight": "Phu Quoc POZ - PQC 06/12/2026"
     }
   },
   "SGN_PQC_ow_data": {
@@ -130,11 +130,11 @@
       "data": "30.11.2026",
       "flight": "Ho Chi Minh / Sajgon KTW - SGN 30/11/2026"
     },
-    "287490": {
-      "cena": 1999,
+    "287498": {
+      "cena": 3299,
       "nazwa": "Phu Quoc",
-      "data": "29.11.2026",
-      "flight": "Phu Quoc POZ - PQC 29/11/2026"
+      "data": "13.12.2026",
+      "flight": "Phu Quoc POZ - PQC 13/12/2026"
     }
   },
   "PMV_rt_data": {},
