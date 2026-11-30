@@ -1,10 +1,10 @@
 {
   "POP_rt_data": {
-    "290021": {
-      "cena": 1999,
+    "290025": {
+      "cena": 2999,
       "nazwa": "Puerto Plata",
-      "data": "30.11.2026",
-      "flight": "Puerto Plata WAW - POP 30/11/2026"
+      "data": "07.12.2026",
+      "flight": "Puerto Plata WAW - POP 07/12/2026"
     }
   },
   "POP_ow_data": {
@@ -88,17 +88,17 @@
     }
   },
   "BKK_HKT_rt_data": {
+    "285762": {
+      "cena": 2499,
+      "nazwa": "Phuket",
+      "data": "01.12.2026",
+      "flight": "Phuket WAW - HKT 01/12/2026"
+    },
     "287992": {
       "cena": 2799,
       "nazwa": "Bangkok",
       "data": "15.01.2027",
       "flight": "Bangkok POZ - BKK 15/01/2027"
-    },
-    "285727": {
-      "cena": 3349,
-      "nazwa": "Phuket",
-      "data": "11.12.2026",
-      "flight": "Phuket KTW - HKT 11/12/2026"
     }
   },
   "BKK_HKT_ow_data": {
