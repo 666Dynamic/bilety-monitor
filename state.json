@@ -1,7 +1,7 @@
 {
   "POP_rt_data": {
     "290025": {
-      "cena": 2999,
+      "cena": 3299,
       "nazwa": "Puerto Plata",
       "data": "07.12.2026",
       "flight": "Puerto Plata WAW - POP 07/12/2026"
@@ -17,7 +17,7 @@
   },
   "LIR_rt_data": {
     "283724": {
-      "cena": 2999,
+      "cena": 1999,
       "nazwa": "Liberia",
       "data": "03.12.2026",
       "flight": "Liberia KTW - LIR 03/12/2026"
@@ -32,11 +32,11 @@
     }
   },
   "PEN_rt_data": {
-    "286288": {
-      "cena": 1949,
+    "286293": {
+      "cena": 2199,
       "nazwa": "Penang",
-      "data": "02.12.2026",
-      "flight": "Penang WAW - PEN 02/12/2026"
+      "data": "09.12.2026",
+      "flight": "Penang WAW - PEN 09/12/2026"
     }
   },
   "PEN_ow_data": {},
@@ -47,24 +47,24 @@
       "data": "17.12.2026",
       "flight": "Puerto Vallarta KTW - PVR 17/12/2026"
     },
-    "288508": {
-      "cena": 2899,
+    "288529": {
+      "cena": 4899,
       "nazwa": "Cancun",
-      "data": "02.12.2026",
-      "flight": "Cancun KTW - CUN 02/12/2026"
+      "data": "13.12.2026",
+      "flight": "Cancun WAW - CUN 13/12/2026"
     }
   },
   "CUN_PVR_ow_data": {
-    "323441": {
-      "cena": 1500,
+    "323445": {
+      "cena": 1699,
       "nazwa": "Cancun",
-      "data": "02.12.2026",
-      "flight": "Cancun KTW - CUN 02/12/2026"
+      "data": "16.12.2026",
+      "flight": "Cancun KTW - CUN 16/12/2026"
     }
   },
   "CMB_rt_data": {
     "287731": {
-      "cena": 1999,
+      "cena": 2099,
       "nazwa": "Colombo",
       "data": "06.12.2026",
       "flight": "Colombo KTW - CMB 06/12/2026"
@@ -72,33 +72,33 @@
   },
   "CMB_ow_data": {},
   "ZNZ_rt_data": {
-    "287086": {
-      "cena": 2299,
+    "286920": {
+      "cena": 3999,
       "nazwa": "Zanzibar",
-      "data": "02.12.2026",
-      "flight": "Zanzibar POZ - ZNZ 02/12/2026"
+      "data": "09.12.2026",
+      "flight": "Zanzibar KTW - ZNZ 09/12/2026"
     }
   },
   "ZNZ_ow_data": {
-    "305986": {
-      "cena": 2999,
+    "286919": {
+      "cena": 3349,
       "nazwa": "Zanzibar",
-      "data": "02.12.2026",
-      "flight": "Zanzibar WRO - ZNZ 02/12/2026"
+      "data": "09.12.2026",
+      "flight": "Zanzibar KTW - ZNZ 09/12/2026"
     }
   },
   "BKK_HKT_rt_data": {
-    "287939": {
-      "cena": 2349,
-      "nazwa": "Bangkok",
-      "data": "05.12.2026",
-      "flight": "Bangkok KTW - BKK 05/12/2026"
-    },
     "285725": {
-      "cena": 3199,
+      "cena": 1999,
       "nazwa": "Phuket",
       "data": "04.12.2026",
       "flight": "Phuket KTW - HKT 04/12/2026"
+    },
+    "287939": {
+      "cena": 2399,
+      "nazwa": "Bangkok",
+      "data": "05.12.2026",
+      "flight": "Bangkok KTW - BKK 05/12/2026"
     }
   },
   "BKK_HKT_ow_data": {
@@ -110,11 +110,11 @@
     }
   },
   "SGN_PQC_rt_data": {
-    "287495": {
-      "cena": 2599,
+    "287576": {
+      "cena": 2049,
       "nazwa": "Phu Quoc",
-      "data": "06.12.2026",
-      "flight": "Phu Quoc POZ - PQC 06/12/2026"
+      "data": "03.12.2026",
+      "flight": "Phu Quoc WAW - PQC 03/12/2026"
     },
     "285824": {
       "cena": 2949,
@@ -124,11 +124,11 @@
     }
   },
   "SGN_PQC_ow_data": {
-    "287494": {
-      "cena": 2499,
+    "287575": {
+      "cena": 1999,
       "nazwa": "Phu Quoc",
-      "data": "06.12.2026",
-      "flight": "Phu Quoc POZ - PQC 06/12/2026"
+      "data": "03.12.2026",
+      "flight": "Phu Quoc WAW - PQC 03/12/2026"
     },
     "285822": {
       "cena": 2949,
