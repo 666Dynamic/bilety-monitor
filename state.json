@@ -15,14 +15,7 @@
       "flight": "Puerto Plata WAW - POP 28/12/2026"
     }
   },
-  "LIR_rt_data": {
-    "309778": {
-      "cena": 3799,
-      "nazwa": "Liberia",
-      "data": "10.12.2026",
-      "flight": "Liberia KTW - LIR 10/12/2026"
-    }
-  },
+  "LIR_rt_data": {},
   "LIR_ow_data": {
     "307312": {
       "cena": 870,
@@ -32,11 +25,11 @@
     }
   },
   "PEN_rt_data": {
-    "286293": {
-      "cena": 1949,
+    "286296": {
+      "cena": 2349,
       "nazwa": "Penang",
-      "data": "09.12.2026",
-      "flight": "Penang WAW - PEN 09/12/2026"
+      "data": "16.12.2026",
+      "flight": "Penang WAW - PEN 16/12/2026"
     }
   },
   "PEN_ow_data": {},
@@ -56,18 +49,18 @@
   },
   "CUN_PVR_ow_data": {
     "323442": {
-      "cena": 1599,
+      "cena": 1399,
       "nazwa": "Cancun",
       "data": "09.12.2026",
       "flight": "Cancun KTW - CUN 09/12/2026"
     }
   },
   "CMB_rt_data": {
-    "287731": {
-      "cena": 1749,
+    "287819": {
+      "cena": 1299,
       "nazwa": "Colombo",
       "data": "06.12.2026",
-      "flight": "Colombo KTW - CMB 06/12/2026"
+      "flight": "Colombo WAW - CMB 06/12/2026"
     }
   },
   "CMB_ow_data": {},
@@ -110,31 +103,31 @@
     }
   },
   "SGN_PQC_rt_data": {
-    "287495": {
-      "cena": 2199,
+    "287496": {
+      "cena": 2499,
       "nazwa": "Phu Quoc",
       "data": "06.12.2026",
       "flight": "Phu Quoc POZ - PQC 06/12/2026"
     },
     "285824": {
-      "cena": 2499,
+      "cena": 2549,
       "nazwa": "Ho Chi Minh / Sajgon",
       "data": "07.12.2026",
       "flight": "Ho Chi Minh / Sajgon KTW - SGN 07/12/2026"
     }
   },
   "SGN_PQC_ow_data": {
+    "287494": {
+      "cena": 1899,
+      "nazwa": "Phu Quoc",
+      "data": "06.12.2026",
+      "flight": "Phu Quoc POZ - PQC 06/12/2026"
+    },
     "285822": {
       "cena": 1949,
       "nazwa": "Ho Chi Minh / Sajgon",
       "data": "07.12.2026",
       "flight": "Ho Chi Minh / Sajgon KTW - SGN 07/12/2026"
-    },
-    "287494": {
-      "cena": 2149,
-      "nazwa": "Phu Quoc",
-      "data": "06.12.2026",
-      "flight": "Phu Quoc POZ - PQC 06/12/2026"
     }
   },
   "PMV_rt_data": {},
