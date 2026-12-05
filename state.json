@@ -15,7 +15,14 @@
       "flight": "Puerto Plata WAW - POP 28/12/2026"
     }
   },
-  "LIR_rt_data": {},
+  "LIR_rt_data": {
+    "309778": {
+      "cena": 3799,
+      "nazwa": "Liberia",
+      "data": "10.12.2026",
+      "flight": "Liberia KTW - LIR 10/12/2026"
+    }
+  },
   "LIR_ow_data": {
     "307312": {
       "cena": 870,
@@ -33,20 +40,7 @@
     }
   },
   "PEN_ow_data": {},
-  "CUN_PVR_rt_data": {
-    "283710": {
-      "cena": 2699,
-      "nazwa": "Puerto Vallarta",
-      "data": "17.12.2026",
-      "flight": "Puerto Vallarta KTW - PVR 17/12/2026"
-    },
-    "288529": {
-      "cena": 4499,
-      "nazwa": "Cancun",
-      "data": "13.12.2026",
-      "flight": "Cancun WAW - CUN 13/12/2026"
-    }
-  },
+  "CUN_PVR_rt_data": {},
   "CUN_PVR_ow_data": {
     "323442": {
       "cena": 1399,
@@ -56,20 +50,20 @@
     }
   },
   "CMB_rt_data": {
-    "287819": {
-      "cena": 1299,
+    "287775": {
+      "cena": 1349,
       "nazwa": "Colombo",
       "data": "06.12.2026",
-      "flight": "Colombo WAW - CMB 06/12/2026"
+      "flight": "Colombo POZ - CMB 06/12/2026"
     }
   },
   "CMB_ow_data": {},
   "ZNZ_rt_data": {
-    "286920": {
+    "306026": {
       "cena": 3599,
       "nazwa": "Zanzibar",
       "data": "09.12.2026",
-      "flight": "Zanzibar KTW - ZNZ 09/12/2026"
+      "flight": "Zanzibar WRO - ZNZ 09/12/2026"
     }
   },
   "ZNZ_ow_data": {
