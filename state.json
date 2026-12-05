@@ -1,18 +1,18 @@
 {
   "POP_rt_data": {
     "290025": {
-      "cena": 2999,
+      "cena": 2499,
       "nazwa": "Puerto Plata",
       "data": "07.12.2026",
       "flight": "Puerto Plata WAW - POP 07/12/2026"
     }
   },
   "POP_ow_data": {
-    "290036": {
-      "cena": 3099,
+    "290024": {
+      "cena": 1599,
       "nazwa": "Puerto Plata",
-      "data": "28.12.2026",
-      "flight": "Puerto Plata WAW - POP 28/12/2026"
+      "data": "07.12.2026",
+      "flight": "Puerto Plata WAW - POP 07/12/2026"
     }
   },
   "LIR_rt_data": {
@@ -47,11 +47,11 @@
       "data": "17.12.2026",
       "flight": "Puerto Vallarta KTW - PVR 17/12/2026"
     },
-    "288529": {
-      "cena": 4499,
+    "288526": {
+      "cena": 3599,
       "nazwa": "Cancun",
-      "data": "13.12.2026",
-      "flight": "Cancun WAW - CUN 13/12/2026"
+      "data": "06.12.2026",
+      "flight": "Cancun WAW - CUN 06/12/2026"
     }
   },
   "CUN_PVR_ow_data": {
@@ -63,33 +63,33 @@
     }
   },
   "CMB_rt_data": {
-    "287775": {
-      "cena": 1399,
+    "287778": {
+      "cena": 2699,
       "nazwa": "Colombo",
-      "data": "06.12.2026",
-      "flight": "Colombo POZ - CMB 06/12/2026"
+      "data": "17.12.2026",
+      "flight": "Colombo POZ - CMB 17/12/2026"
     }
   },
   "CMB_ow_data": {},
   "ZNZ_rt_data": {
-    "306026": {
-      "cena": 3599,
+    "286920": {
+      "cena": 2599,
       "nazwa": "Zanzibar",
       "data": "09.12.2026",
-      "flight": "Zanzibar WRO - ZNZ 09/12/2026"
+      "flight": "Zanzibar KTW - ZNZ 09/12/2026"
     }
   },
   "ZNZ_ow_data": {
-    "286923": {
-      "cena": 2699,
+    "287004": {
+      "cena": 1699,
       "nazwa": "Zanzibar",
-      "data": "16.12.2026",
-      "flight": "Zanzibar KTW - ZNZ 16/12/2026"
+      "data": "09.12.2026",
+      "flight": "Zanzibar WAW - ZNZ 09/12/2026"
     }
   },
   "BKK_HKT_rt_data": {
     "285765": {
-      "cena": 2499,
+      "cena": 2449,
       "nazwa": "Phuket",
       "data": "08.12.2026",
       "flight": "Phuket WAW - HKT 08/12/2026"
@@ -131,7 +131,7 @@
       "flight": "Phu Quoc POZ - PQC 06/12/2026"
     },
     "285822": {
-      "cena": 1949,
+      "cena": 1999,
       "nazwa": "Ho Chi Minh / Sajgon",
       "data": "07.12.2026",
       "flight": "Ho Chi Minh / Sajgon KTW - SGN 07/12/2026"
