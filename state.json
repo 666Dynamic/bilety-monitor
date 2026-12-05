@@ -41,39 +41,39 @@
   },
   "PEN_ow_data": {},
   "CUN_PVR_rt_data": {
+    "288526": {
+      "cena": 2099,
+      "nazwa": "Cancun",
+      "data": "06.12.2026",
+      "flight": "Cancun WAW - CUN 06/12/2026"
+    },
     "283710": {
       "cena": 2699,
       "nazwa": "Puerto Vallarta",
       "data": "17.12.2026",
       "flight": "Puerto Vallarta KTW - PVR 17/12/2026"
-    },
-    "288526": {
-      "cena": 3599,
-      "nazwa": "Cancun",
-      "data": "06.12.2026",
-      "flight": "Cancun WAW - CUN 06/12/2026"
     }
   },
   "CUN_PVR_ow_data": {
     "323442": {
-      "cena": 1399,
+      "cena": 1199,
       "nazwa": "Cancun",
       "data": "09.12.2026",
       "flight": "Cancun KTW - CUN 09/12/2026"
     }
   },
   "CMB_rt_data": {
-    "287778": {
-      "cena": 2699,
+    "287775": {
+      "cena": 999,
       "nazwa": "Colombo",
-      "data": "17.12.2026",
-      "flight": "Colombo POZ - CMB 17/12/2026"
+      "data": "06.12.2026",
+      "flight": "Colombo POZ - CMB 06/12/2026"
     }
   },
   "CMB_ow_data": {},
   "ZNZ_rt_data": {
     "286920": {
-      "cena": 2599,
+      "cena": 2099,
       "nazwa": "Zanzibar",
       "data": "09.12.2026",
       "flight": "Zanzibar KTW - ZNZ 09/12/2026"
@@ -81,7 +81,7 @@
   },
   "ZNZ_ow_data": {
     "287004": {
-      "cena": 1699,
+      "cena": 899,
       "nazwa": "Zanzibar",
       "data": "09.12.2026",
       "flight": "Zanzibar WAW - ZNZ 09/12/2026"
