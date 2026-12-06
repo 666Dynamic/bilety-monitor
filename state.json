@@ -41,17 +41,17 @@
   },
   "PEN_ow_data": {},
   "CUN_PVR_rt_data": {
-    "288526": {
-      "cena": 2099,
-      "nazwa": "Cancun",
-      "data": "06.12.2026",
-      "flight": "Cancun WAW - CUN 06/12/2026"
-    },
     "283710": {
       "cena": 2699,
       "nazwa": "Puerto Vallarta",
       "data": "17.12.2026",
       "flight": "Puerto Vallarta KTW - PVR 17/12/2026"
+    },
+    "288510": {
+      "cena": 3899,
+      "nazwa": "Cancun",
+      "data": "09.12.2026",
+      "flight": "Cancun KTW - CUN 09/12/2026"
     }
   },
   "CUN_PVR_ow_data": {
@@ -63,11 +63,11 @@
     }
   },
   "CMB_rt_data": {
-    "287775": {
-      "cena": 999,
+    "287734": {
+      "cena": 2849,
       "nazwa": "Colombo",
-      "data": "06.12.2026",
-      "flight": "Colombo POZ - CMB 06/12/2026"
+      "data": "17.12.2026",
+      "flight": "Colombo KTW - CMB 17/12/2026"
     }
   },
   "CMB_ow_data": {},
@@ -110,31 +110,31 @@
     }
   },
   "SGN_PQC_rt_data": {
-    "287496": {
-      "cena": 1999,
+    "287581": {
+      "cena": 2949,
       "nazwa": "Phu Quoc",
-      "data": "06.12.2026",
-      "flight": "Phu Quoc POZ - PQC 06/12/2026"
+      "data": "10.12.2026",
+      "flight": "Phu Quoc WAW - PQC 10/12/2026"
     },
-    "285823": {
-      "cena": 2399,
+    "285828": {
+      "cena": 4399,
       "nazwa": "Ho Chi Minh / Sajgon",
-      "data": "07.12.2026",
-      "flight": "Ho Chi Minh / Sajgon KTW - SGN 07/12/2026"
+      "data": "14.12.2026",
+      "flight": "Ho Chi Minh / Sajgon KTW - SGN 14/12/2026"
     }
   },
   "SGN_PQC_ow_data": {
-    "287494": {
-      "cena": 1899,
+    "287498": {
+      "cena": 2999,
       "nazwa": "Phu Quoc",
-      "data": "06.12.2026",
-      "flight": "Phu Quoc POZ - PQC 06/12/2026"
+      "data": "13.12.2026",
+      "flight": "Phu Quoc POZ - PQC 13/12/2026"
     },
-    "285822": {
-      "cena": 1999,
+    "285826": {
+      "cena": 4199,
       "nazwa": "Ho Chi Minh / Sajgon",
-      "data": "07.12.2026",
-      "flight": "Ho Chi Minh / Sajgon KTW - SGN 07/12/2026"
+      "data": "14.12.2026",
+      "flight": "Ho Chi Minh / Sajgon KTW - SGN 14/12/2026"
     }
   },
   "PMV_rt_data": {},
