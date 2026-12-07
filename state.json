@@ -1,18 +1,18 @@
 {
   "POP_rt_data": {
-    "290025": {
-      "cena": 2499,
+    "290029": {
+      "cena": 3449,
       "nazwa": "Puerto Plata",
-      "data": "07.12.2026",
-      "flight": "Puerto Plata WAW - POP 07/12/2026"
+      "data": "14.12.2026",
+      "flight": "Puerto Plata WAW - POP 14/12/2026"
     }
   },
   "POP_ow_data": {
-    "290024": {
-      "cena": 1599,
+    "290036": {
+      "cena": 3099,
       "nazwa": "Puerto Plata",
-      "data": "07.12.2026",
-      "flight": "Puerto Plata WAW - POP 07/12/2026"
+      "data": "28.12.2026",
+      "flight": "Puerto Plata WAW - POP 28/12/2026"
     }
   },
   "LIR_rt_data": {
@@ -40,7 +40,20 @@
     }
   },
   "PEN_ow_data": {},
-  "CUN_PVR_rt_data": {},
+  "CUN_PVR_rt_data": {
+    "283710": {
+      "cena": 2699,
+      "nazwa": "Puerto Vallarta",
+      "data": "17.12.2026",
+      "flight": "Puerto Vallarta KTW - PVR 17/12/2026"
+    },
+    "288510": {
+      "cena": 3199,
+      "nazwa": "Cancun",
+      "data": "09.12.2026",
+      "flight": "Cancun KTW - CUN 09/12/2026"
+    }
+  },
   "CUN_PVR_ow_data": {
     "323442": {
       "cena": 1199,
