@@ -1,7 +1,7 @@
 {
   "POP_rt_data": {
     "290029": {
-      "cena": 3449,
+      "cena": 3249,
       "nazwa": "Puerto Plata",
       "data": "14.12.2026",
       "flight": "Puerto Plata WAW - POP 14/12/2026"
@@ -32,39 +32,39 @@
     }
   },
   "PEN_rt_data": {
-    "286292": {
-      "cena": 2249,
+    "286296": {
+      "cena": 2519,
       "nazwa": "Penang",
-      "data": "09.12.2026",
-      "flight": "Penang WAW - PEN 09/12/2026"
+      "data": "16.12.2026",
+      "flight": "Penang WAW - PEN 16/12/2026"
     }
   },
   "PEN_ow_data": {},
   "CUN_PVR_rt_data": {
-    "288510": {
-      "cena": 2249,
-      "nazwa": "Cancun",
-      "data": "09.12.2026",
-      "flight": "Cancun KTW - CUN 09/12/2026"
-    },
     "283710": {
       "cena": 2499,
       "nazwa": "Puerto Vallarta",
       "data": "17.12.2026",
       "flight": "Puerto Vallarta KTW - PVR 17/12/2026"
+    },
+    "288529": {
+      "cena": 3299,
+      "nazwa": "Cancun",
+      "data": "13.12.2026",
+      "flight": "Cancun WAW - CUN 13/12/2026"
     }
   },
   "CUN_PVR_ow_data": {
-    "323442": {
-      "cena": 999,
+    "323445": {
+      "cena": 1199,
       "nazwa": "Cancun",
-      "data": "09.12.2026",
-      "flight": "Cancun KTW - CUN 09/12/2026"
+      "data": "16.12.2026",
+      "flight": "Cancun KTW - CUN 16/12/2026"
     }
   },
   "CMB_rt_data": {
     "287778": {
-      "cena": 2299,
+      "cena": 1999,
       "nazwa": "Colombo",
       "data": "17.12.2026",
       "flight": "Colombo POZ - CMB 17/12/2026"
@@ -94,11 +94,11 @@
       "data": "11.12.2026",
       "flight": "Phuket KTW - HKT 11/12/2026"
     },
-    "287983": {
+    "287996": {
       "cena": 2999,
       "nazwa": "Bangkok",
-      "data": "11.12.2026",
-      "flight": "Bangkok POZ - BKK 11/12/2026"
+      "data": "29.01.2027",
+      "flight": "Bangkok POZ - BKK 29/01/2027"
     }
   },
   "BKK_HKT_ow_data": {
@@ -111,7 +111,7 @@
   },
   "SGN_PQC_rt_data": {
     "287581": {
-      "cena": 2299,
+      "cena": 2349,
       "nazwa": "Phu Quoc",
       "data": "10.12.2026",
       "flight": "Phu Quoc WAW - PQC 10/12/2026"
