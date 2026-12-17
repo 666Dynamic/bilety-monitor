@@ -27,11 +27,11 @@
   },
   "PEN_ow_data": {},
   "CUN_PVR_rt_data": {
-    "283710": {
-      "cena": 1249,
+    "283711": {
+      "cena": 2149,
       "nazwa": "Puerto Vallarta",
-      "data": "17.12.2026",
-      "flight": "Puerto Vallarta KTW - PVR 17/12/2026"
+      "data": "24.12.2026",
+      "flight": "Puerto Vallarta KTW - PVR 24/12/2026"
     },
     "288530": {
       "cena": 2499,
@@ -49,33 +49,33 @@
     }
   },
   "CMB_rt_data": {
-    "287734": {
-      "cena": 1299,
+    "287761": {
+      "cena": 3149,
       "nazwa": "Colombo",
-      "data": "17.12.2026",
-      "flight": "Colombo KTW - CMB 17/12/2026"
+      "data": "21.03.2027",
+      "flight": "Colombo KTW - CMB 21/03/2027"
     }
   },
   "CMB_ow_data": {},
   "ZNZ_rt_data": {
-    "306030": {
+    "287106": {
       "cena": 3699,
       "nazwa": "Zanzibar",
       "data": "06.01.2027",
-      "flight": "Zanzibar WRO - ZNZ 06/01/2027"
+      "flight": "Zanzibar POZ - ZNZ 06/01/2027"
     }
   },
   "ZNZ_ow_data": {
-    "287016": {
+    "305994": {
       "cena": 2299,
       "nazwa": "Zanzibar",
       "data": "30.12.2026",
-      "flight": "Zanzibar WAW - ZNZ 30/12/2026"
+      "flight": "Zanzibar WRO - ZNZ 30/12/2026"
     }
   },
   "BKK_HKT_rt_data": {
     "300936": {
-      "cena": 2699,
+      "cena": 2749,
       "nazwa": "Bangkok",
       "data": "20.12.2026",
       "flight": "Bangkok WAW - BKK 20/12/2026"
