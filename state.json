@@ -19,7 +19,7 @@
   "LIR_ow_data": {},
   "PEN_rt_data": {
     "286300": {
-      "cena": 2499,
+      "cena": 2349,
       "nazwa": "Penang",
       "data": "23.12.2026",
       "flight": "Penang WAW - PEN 23/12/2026"
@@ -28,7 +28,7 @@
   "PEN_ow_data": {},
   "CUN_PVR_rt_data": {
     "283711": {
-      "cena": 1999,
+      "cena": 1799,
       "nazwa": "Puerto Vallarta",
       "data": "24.12.2026",
       "flight": "Puerto Vallarta KTW - PVR 24/12/2026"
@@ -42,7 +42,7 @@
   },
   "CUN_PVR_ow_data": {
     "323446": {
-      "cena": 1299,
+      "cena": 1199,
       "nazwa": "Cancun",
       "data": "23.12.2026",
       "flight": "Cancun KTW - CUN 23/12/2026"
@@ -58,11 +58,11 @@
   },
   "CMB_ow_data": {},
   "ZNZ_rt_data": {
-    "287106": {
+    "287021": {
       "cena": 3699,
       "nazwa": "Zanzibar",
       "data": "06.01.2027",
-      "flight": "Zanzibar POZ - ZNZ 06/01/2027"
+      "flight": "Zanzibar WAW - ZNZ 06/01/2027"
     }
   },
   "ZNZ_ow_data": {
@@ -74,17 +74,17 @@
     }
   },
   "BKK_HKT_rt_data": {
-    "287990": {
-      "cena": 2749,
+    "287994": {
+      "cena": 2649,
       "nazwa": "Bangkok",
-      "data": "08.01.2027",
-      "flight": "Bangkok POZ - BKK 08/01/2027"
+      "data": "22.01.2027",
+      "flight": "Bangkok POZ - BKK 22/01/2027"
     },
-    "285747": {
-      "cena": 5499,
+    "285768": {
+      "cena": 4299,
       "nazwa": "Phuket",
-      "data": "19.02.2027",
-      "flight": "Phuket KTW - HKT 19/02/2027"
+      "data": "22.12.2026",
+      "flight": "Phuket WAW - HKT 22/12/2026"
     }
   },
   "BKK_HKT_ow_data": {
@@ -111,7 +111,7 @@
   },
   "SGN_PQC_ow_data": {
     "285830": {
-      "cena": 2499,
+      "cena": 2699,
       "nazwa": "Ho Chi Minh / Sajgon",
       "data": "21.12.2026",
       "flight": "Ho Chi Minh / Sajgon KTW - SGN 21/12/2026"
