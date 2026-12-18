@@ -19,7 +19,7 @@
   "LIR_ow_data": {},
   "PEN_rt_data": {
     "286300": {
-      "cena": 2349,
+      "cena": 2399,
       "nazwa": "Penang",
       "data": "23.12.2026",
       "flight": "Penang WAW - PEN 23/12/2026"
@@ -34,7 +34,7 @@
       "flight": "Puerto Vallarta KTW - PVR 24/12/2026"
     },
     "288530": {
-      "cena": 2549,
+      "cena": 2699,
       "nazwa": "Cancun",
       "data": "20.12.2026",
       "flight": "Cancun WAW - CUN 20/12/2026"
@@ -58,19 +58,19 @@
   },
   "CMB_ow_data": {},
   "ZNZ_rt_data": {
-    "306030": {
+    "286936": {
       "cena": 3699,
       "nazwa": "Zanzibar",
       "data": "06.01.2027",
-      "flight": "Zanzibar WRO - ZNZ 06/01/2027"
+      "flight": "Zanzibar KTW - ZNZ 06/01/2027"
     }
   },
   "ZNZ_ow_data": {
-    "287101": {
+    "287016": {
       "cena": 2299,
       "nazwa": "Zanzibar",
       "data": "30.12.2026",
-      "flight": "Zanzibar POZ - ZNZ 30/12/2026"
+      "flight": "Zanzibar WAW - ZNZ 30/12/2026"
     }
   },
   "BKK_HKT_rt_data": {
