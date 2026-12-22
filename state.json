@@ -19,7 +19,7 @@
   "LIR_ow_data": {},
   "PEN_rt_data": {
     "286305": {
-      "cena": 3749,
+      "cena": 3349,
       "nazwa": "Penang",
       "data": "30.12.2026",
       "flight": "Penang WAW - PEN 30/12/2026"
@@ -27,17 +27,17 @@
   },
   "PEN_ow_data": {},
   "CUN_PVR_rt_data": {
-    "283711": {
-      "cena": 2199,
-      "nazwa": "Puerto Vallarta",
-      "data": "24.12.2026",
-      "flight": "Puerto Vallarta KTW - PVR 24/12/2026"
-    },
     "288513": {
-      "cena": 2199,
+      "cena": 2149,
       "nazwa": "Cancun",
       "data": "23.12.2026",
       "flight": "Cancun KTW - CUN 23/12/2026"
+    },
+    "283711": {
+      "cena": 2249,
+      "nazwa": "Puerto Vallarta",
+      "data": "24.12.2026",
+      "flight": "Puerto Vallarta KTW - PVR 24/12/2026"
     }
   },
   "CUN_PVR_ow_data": {
@@ -58,16 +58,16 @@
   },
   "CMB_ow_data": {},
   "ZNZ_rt_data": {
-    "287106": {
-      "cena": 3699,
+    "287118": {
+      "cena": 4199,
       "nazwa": "Zanzibar",
-      "data": "06.01.2027",
-      "flight": "Zanzibar POZ - ZNZ 06/01/2027"
+      "data": "27.01.2027",
+      "flight": "Zanzibar POZ - ZNZ 27/01/2027"
     }
   },
   "ZNZ_ow_data": {
     "287016": {
-      "cena": 2299,
+      "cena": 1799,
       "nazwa": "Zanzibar",
       "data": "30.12.2026",
       "flight": "Zanzibar WAW - ZNZ 30/12/2026"
@@ -75,16 +75,16 @@
   },
   "BKK_HKT_rt_data": {
     "287998": {
-      "cena": 3299,
+      "cena": 3349,
       "nazwa": "Bangkok",
       "data": "05.02.2027",
       "flight": "Bangkok POZ - BKK 05/02/2027"
     },
-    "285753": {
-      "cena": 4899,
+    "285731": {
+      "cena": 4500,
       "nazwa": "Phuket",
-      "data": "12.03.2027",
-      "flight": "Phuket KTW - HKT 12/03/2027"
+      "data": "25.12.2026",
+      "flight": "Phuket KTW - HKT 25/12/2026"
     }
   },
   "BKK_HKT_ow_data": {
@@ -96,11 +96,11 @@
     }
   },
   "SGN_PQC_rt_data": {
-    "287547": {
+    "287543": {
       "cena": 3899,
       "nazwa": "Phu Quoc",
-      "data": "07.03.2027",
-      "flight": "Phu Quoc POZ - PQC 07/03/2027"
+      "data": "28.02.2027",
+      "flight": "Phu Quoc POZ - PQC 28/02/2027"
     },
     "285835": {
       "cena": 8999,
