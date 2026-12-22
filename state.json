@@ -34,7 +34,7 @@
       "flight": "Puerto Vallarta KTW - PVR 24/12/2026"
     },
     "288513": {
-      "cena": 2699,
+      "cena": 2199,
       "nazwa": "Cancun",
       "data": "23.12.2026",
       "flight": "Cancun KTW - CUN 23/12/2026"
@@ -58,19 +58,19 @@
   },
   "CMB_ow_data": {},
   "ZNZ_rt_data": {
-    "306030": {
+    "287106": {
       "cena": 3699,
       "nazwa": "Zanzibar",
       "data": "06.01.2027",
-      "flight": "Zanzibar WRO - ZNZ 06/01/2027"
+      "flight": "Zanzibar POZ - ZNZ 06/01/2027"
     }
   },
   "ZNZ_ow_data": {
-    "305994": {
+    "287016": {
       "cena": 2299,
       "nazwa": "Zanzibar",
       "data": "30.12.2026",
-      "flight": "Zanzibar WRO - ZNZ 30/12/2026"
+      "flight": "Zanzibar WAW - ZNZ 30/12/2026"
     }
   },
   "BKK_HKT_rt_data": {
@@ -80,11 +80,11 @@
       "data": "05.02.2027",
       "flight": "Bangkok POZ - BKK 05/02/2027"
     },
-    "285731": {
-      "cena": 4500,
+    "285753": {
+      "cena": 4899,
       "nazwa": "Phuket",
-      "data": "25.12.2026",
-      "flight": "Phuket KTW - HKT 25/12/2026"
+      "data": "12.03.2027",
+      "flight": "Phuket KTW - HKT 12/03/2027"
     }
   },
   "BKK_HKT_ow_data": {
@@ -96,14 +96,14 @@
     }
   },
   "SGN_PQC_rt_data": {
-    "287543": {
+    "287547": {
       "cena": 3899,
       "nazwa": "Phu Quoc",
-      "data": "28.02.2027",
-      "flight": "Phu Quoc POZ - PQC 28/02/2027"
+      "data": "07.03.2027",
+      "flight": "Phu Quoc POZ - PQC 07/03/2027"
     },
     "285835": {
-      "cena": 9999,
+      "cena": 8999,
       "nazwa": "Ho Chi Minh / Sajgon",
       "data": "28.12.2026",
       "flight": "Ho Chi Minh / Sajgon KTW - SGN 28/12/2026"
@@ -111,16 +111,16 @@
   },
   "SGN_PQC_ow_data": {
     "285834": {
-      "cena": 3650,
+      "cena": 3499,
       "nazwa": "Ho Chi Minh / Sajgon",
       "data": "28.12.2026",
       "flight": "Ho Chi Minh / Sajgon KTW - SGN 28/12/2026"
     },
-    "287530": {
+    "287546": {
       "cena": 3899,
       "nazwa": "Phu Quoc",
-      "data": "07.02.2027",
-      "flight": "Phu Quoc POZ - PQC 07/02/2027"
+      "data": "07.03.2027",
+      "flight": "Phu Quoc POZ - PQC 07/03/2027"
     }
   },
   "PMV_rt_data": {},
