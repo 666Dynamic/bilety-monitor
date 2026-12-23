@@ -1,10 +1,10 @@
 {
   "POP_rt_data": {
-    "290041": {
-      "cena": 4449,
+    "290037": {
+      "cena": 4299,
       "nazwa": "Puerto Plata",
-      "data": "04.01.2027",
-      "flight": "Puerto Plata WAW - POP 04/01/2027"
+      "data": "28.12.2026",
+      "flight": "Puerto Plata WAW - POP 28/12/2026"
     }
   },
   "POP_ow_data": {
@@ -19,7 +19,7 @@
   "LIR_ow_data": {},
   "PEN_rt_data": {
     "286305": {
-      "cena": 3599,
+      "cena": 3349,
       "nazwa": "Penang",
       "data": "30.12.2026",
       "flight": "Penang WAW - PEN 30/12/2026"
@@ -28,13 +28,13 @@
   "PEN_ow_data": {},
   "CUN_PVR_rt_data": {
     "283711": {
-      "cena": 2249,
+      "cena": 1799,
       "nazwa": "Puerto Vallarta",
       "data": "24.12.2026",
       "flight": "Puerto Vallarta KTW - PVR 24/12/2026"
     },
     "288515": {
-      "cena": 5899,
+      "cena": 5499,
       "nazwa": "Cancun",
       "data": "30.12.2026",
       "flight": "Cancun KTW - CUN 30/12/2026"
@@ -58,19 +58,19 @@
   },
   "CMB_ow_data": {},
   "ZNZ_rt_data": {
-    "287033": {
+    "306033": {
       "cena": 4199,
       "nazwa": "Zanzibar",
       "data": "27.01.2027",
-      "flight": "Zanzibar WAW - ZNZ 27/01/2027"
+      "flight": "Zanzibar WRO - ZNZ 27/01/2027"
     }
   },
   "ZNZ_ow_data": {
-    "287016": {
-      "cena": 1799,
+    "305994": {
+      "cena": 1499,
       "nazwa": "Zanzibar",
       "data": "30.12.2026",
-      "flight": "Zanzibar WAW - ZNZ 30/12/2026"
+      "flight": "Zanzibar WRO - ZNZ 30/12/2026"
     }
   },
   "BKK_HKT_rt_data": {
@@ -103,7 +103,7 @@
       "flight": "Phu Quoc POZ - PQC 10/01/2027"
     },
     "285835": {
-      "cena": 8999,
+      "cena": 8799,
       "nazwa": "Ho Chi Minh / Sajgon",
       "data": "28.12.2026",
       "flight": "Ho Chi Minh / Sajgon KTW - SGN 28/12/2026"
@@ -111,7 +111,7 @@
   },
   "SGN_PQC_ow_data": {
     "285834": {
-      "cena": 2999,
+      "cena": 2199,
       "nazwa": "Ho Chi Minh / Sajgon",
       "data": "28.12.2026",
       "flight": "Ho Chi Minh / Sajgon KTW - SGN 28/12/2026"
