@@ -27,17 +27,17 @@
   },
   "PEN_ow_data": {},
   "CUN_PVR_rt_data": {
-    "288513": {
-      "cena": 2149,
-      "nazwa": "Cancun",
-      "data": "23.12.2026",
-      "flight": "Cancun KTW - CUN 23/12/2026"
-    },
     "283711": {
       "cena": 2249,
       "nazwa": "Puerto Vallarta",
       "data": "24.12.2026",
       "flight": "Puerto Vallarta KTW - PVR 24/12/2026"
+    },
+    "288515": {
+      "cena": 5899,
+      "nazwa": "Cancun",
+      "data": "30.12.2026",
+      "flight": "Cancun KTW - CUN 30/12/2026"
     }
   },
   "CUN_PVR_ow_data": {
@@ -58,19 +58,19 @@
   },
   "CMB_ow_data": {},
   "ZNZ_rt_data": {
-    "287118": {
+    "306033": {
       "cena": 4199,
       "nazwa": "Zanzibar",
       "data": "27.01.2027",
-      "flight": "Zanzibar POZ - ZNZ 27/01/2027"
+      "flight": "Zanzibar WRO - ZNZ 27/01/2027"
     }
   },
   "ZNZ_ow_data": {
-    "305994": {
+    "287101": {
       "cena": 1799,
       "nazwa": "Zanzibar",
       "data": "30.12.2026",
-      "flight": "Zanzibar WRO - ZNZ 30/12/2026"
+      "flight": "Zanzibar POZ - ZNZ 30/12/2026"
     }
   },
   "BKK_HKT_rt_data": {
@@ -80,11 +80,11 @@
       "data": "22.01.2027",
       "flight": "Bangkok POZ - BKK 22/01/2027"
     },
-    "285731": {
-      "cena": 4500,
+    "285753": {
+      "cena": 4899,
       "nazwa": "Phuket",
-      "data": "25.12.2026",
-      "flight": "Phuket KTW - HKT 25/12/2026"
+      "data": "12.03.2027",
+      "flight": "Phuket KTW - HKT 12/03/2027"
     }
   },
   "BKK_HKT_ow_data": {
