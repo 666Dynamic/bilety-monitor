@@ -1,10 +1,10 @@
 {
   "POP_rt_data": {
-    "290037": {
+    "290041": {
       "cena": 4449,
       "nazwa": "Puerto Plata",
-      "data": "28.12.2026",
-      "flight": "Puerto Plata WAW - POP 28/12/2026"
+      "data": "04.01.2027",
+      "flight": "Puerto Plata WAW - POP 04/01/2027"
     }
   },
   "POP_ow_data": {
@@ -19,7 +19,7 @@
   "LIR_ow_data": {},
   "PEN_rt_data": {
     "286305": {
-      "cena": 2999,
+      "cena": 3099,
       "nazwa": "Penang",
       "data": "30.12.2026",
       "flight": "Penang WAW - PEN 30/12/2026"
@@ -27,11 +27,11 @@
   },
   "PEN_ow_data": {},
   "CUN_PVR_rt_data": {
-    "283711": {
-      "cena": 2249,
+    "283712": {
+      "cena": 2799,
       "nazwa": "Puerto Vallarta",
-      "data": "24.12.2026",
-      "flight": "Puerto Vallarta KTW - PVR 24/12/2026"
+      "data": "31.12.2026",
+      "flight": "Puerto Vallarta KTW - PVR 31/12/2026"
     },
     "288515": {
       "cena": 5499,
@@ -74,11 +74,11 @@
     }
   },
   "BKK_HKT_rt_data": {
-    "287994": {
-      "cena": 2749,
+    "287998": {
+      "cena": 3349,
       "nazwa": "Bangkok",
-      "data": "22.01.2027",
-      "flight": "Bangkok POZ - BKK 22/01/2027"
+      "data": "05.02.2027",
+      "flight": "Bangkok POZ - BKK 05/02/2027"
     },
     "285753": {
       "cena": 4899,
@@ -96,11 +96,11 @@
     }
   },
   "SGN_PQC_rt_data": {
-    "287515": {
+    "287543": {
       "cena": 3899,
       "nazwa": "Phu Quoc",
-      "data": "10.01.2027",
-      "flight": "Phu Quoc POZ - PQC 10/01/2027"
+      "data": "28.02.2027",
+      "flight": "Phu Quoc POZ - PQC 28/02/2027"
     },
     "285835": {
       "cena": 8799,
@@ -116,11 +116,11 @@
       "data": "28.12.2026",
       "flight": "Ho Chi Minh / Sajgon KTW - SGN 28/12/2026"
     },
-    "287546": {
+    "287510": {
       "cena": 3899,
       "nazwa": "Phu Quoc",
-      "data": "07.03.2027",
-      "flight": "Phu Quoc POZ - PQC 07/03/2027"
+      "data": "03.01.2027",
+      "flight": "Phu Quoc POZ - PQC 03/01/2027"
     }
   },
   "PMV_rt_data": {},
