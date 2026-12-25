@@ -19,7 +19,7 @@
   "LIR_ow_data": {},
   "PEN_rt_data": {
     "286305": {
-      "cena": 3199,
+      "cena": 3249,
       "nazwa": "Penang",
       "data": "30.12.2026",
       "flight": "Penang WAW - PEN 30/12/2026"
@@ -58,11 +58,11 @@
   },
   "CMB_ow_data": {},
   "ZNZ_rt_data": {
-    "287033": {
+    "306033": {
       "cena": 4199,
       "nazwa": "Zanzibar",
       "data": "27.01.2027",
-      "flight": "Zanzibar WAW - ZNZ 27/01/2027"
+      "flight": "Zanzibar WRO - ZNZ 27/01/2027"
     }
   },
   "ZNZ_ow_data": {
@@ -96,11 +96,11 @@
     }
   },
   "SGN_PQC_rt_data": {
-    "287515": {
+    "287551": {
       "cena": 3899,
       "nazwa": "Phu Quoc",
-      "data": "10.01.2027",
-      "flight": "Phu Quoc POZ - PQC 10/01/2027"
+      "data": "14.03.2027",
+      "flight": "Phu Quoc POZ - PQC 14/03/2027"
     },
     "285835": {
       "cena": 8799,
@@ -111,7 +111,7 @@
   },
   "SGN_PQC_ow_data": {
     "285834": {
-      "cena": 2249,
+      "cena": 1999,
       "nazwa": "Ho Chi Minh / Sajgon",
       "data": "28.12.2026",
       "flight": "Ho Chi Minh / Sajgon KTW - SGN 28/12/2026"
