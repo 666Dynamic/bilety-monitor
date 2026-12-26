@@ -1,7 +1,7 @@
 {
   "POP_rt_data": {
     "290041": {
-      "cena": 4349,
+      "cena": 4499,
       "nazwa": "Puerto Plata",
       "data": "04.01.2027",
       "flight": "Puerto Plata WAW - POP 04/01/2027"
@@ -34,7 +34,7 @@
       "flight": "Puerto Vallarta KTW - PVR 25/02/2027"
     },
     "288515": {
-      "cena": 4999,
+      "cena": 4699,
       "nazwa": "Cancun",
       "data": "30.12.2026",
       "flight": "Cancun KTW - CUN 30/12/2026"
@@ -42,7 +42,7 @@
   },
   "CUN_PVR_ow_data": {
     "323447": {
-      "cena": 1699,
+      "cena": 1399,
       "nazwa": "Cancun",
       "data": "30.12.2026",
       "flight": "Cancun KTW - CUN 30/12/2026"
@@ -96,11 +96,11 @@
     }
   },
   "SGN_PQC_rt_data": {
-    "287515": {
+    "287543": {
       "cena": 3899,
       "nazwa": "Phu Quoc",
-      "data": "10.01.2027",
-      "flight": "Phu Quoc POZ - PQC 10/01/2027"
+      "data": "28.02.2027",
+      "flight": "Phu Quoc POZ - PQC 28/02/2027"
     },
     "285835": {
       "cena": 8799,
@@ -110,17 +110,11 @@
     }
   },
   "SGN_PQC_ow_data": {
-    "285834": {
-      "cena": 2149,
-      "nazwa": "Ho Chi Minh / Sajgon",
-      "data": "28.12.2026",
-      "flight": "Ho Chi Minh / Sajgon KTW - SGN 28/12/2026"
-    },
-    "287530": {
+    "287546": {
       "cena": 3899,
       "nazwa": "Phu Quoc",
-      "data": "07.02.2027",
-      "flight": "Phu Quoc POZ - PQC 07/02/2027"
+      "data": "07.03.2027",
+      "flight": "Phu Quoc POZ - PQC 07/03/2027"
     }
   },
   "PMV_rt_data": {},
