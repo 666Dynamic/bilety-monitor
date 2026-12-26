@@ -1,18 +1,18 @@
 {
   "POP_rt_data": {
-    "290041": {
-      "cena": 4499,
-      "nazwa": "Puerto Plata",
-      "data": "04.01.2027",
-      "flight": "Puerto Plata WAW - POP 04/01/2027"
-    }
-  },
-  "POP_ow_data": {
-    "290036": {
-      "cena": 2499,
+    "290037": {
+      "cena": 3999,
       "nazwa": "Puerto Plata",
       "data": "28.12.2026",
       "flight": "Puerto Plata WAW - POP 28/12/2026"
+    }
+  },
+  "POP_ow_data": {
+    "290104": {
+      "cena": 3499,
+      "nazwa": "Puerto Plata",
+      "data": "26.04.2027",
+      "flight": "Puerto Plata WAW - POP 26/04/2027"
     }
   },
   "LIR_rt_data": {},
@@ -58,11 +58,11 @@
   },
   "CMB_ow_data": {},
   "ZNZ_rt_data": {
-    "287118": {
+    "287033": {
       "cena": 4199,
       "nazwa": "Zanzibar",
       "data": "27.01.2027",
-      "flight": "Zanzibar POZ - ZNZ 27/01/2027"
+      "flight": "Zanzibar WAW - ZNZ 27/01/2027"
     }
   },
   "ZNZ_ow_data": {
@@ -97,7 +97,7 @@
   },
   "SGN_PQC_rt_data": {
     "287508": {
-      "cena": 3250,
+      "cena": 3300,
       "nazwa": "Phu Quoc",
       "data": "27.12.2026",
       "flight": "Phu Quoc POZ - PQC 27/12/2026"
