@@ -19,7 +19,7 @@
   "LIR_ow_data": {},
   "PEN_rt_data": {
     "286305": {
-      "cena": 3299,
+      "cena": 3099,
       "nazwa": "Penang",
       "data": "30.12.2026",
       "flight": "Penang WAW - PEN 30/12/2026"
@@ -34,7 +34,7 @@
       "flight": "Puerto Vallarta KTW - PVR 25/02/2027"
     },
     "288515": {
-      "cena": 4199,
+      "cena": 4249,
       "nazwa": "Cancun",
       "data": "30.12.2026",
       "flight": "Cancun KTW - CUN 30/12/2026"
@@ -42,7 +42,7 @@
   },
   "CUN_PVR_ow_data": {
     "323447": {
-      "cena": 1399,
+      "cena": 1449,
       "nazwa": "Cancun",
       "data": "30.12.2026",
       "flight": "Cancun KTW - CUN 30/12/2026"
@@ -96,14 +96,14 @@
     }
   },
   "SGN_PQC_rt_data": {
-    "287551": {
+    "287515": {
       "cena": 3899,
       "nazwa": "Phu Quoc",
-      "data": "14.03.2027",
-      "flight": "Phu Quoc POZ - PQC 14/03/2027"
+      "data": "10.01.2027",
+      "flight": "Phu Quoc POZ - PQC 10/01/2027"
     },
     "285835": {
-      "cena": 6950,
+      "cena": 6500,
       "nazwa": "Ho Chi Minh / Sajgon",
       "data": "28.12.2026",
       "flight": "Ho Chi Minh / Sajgon KTW - SGN 28/12/2026"
@@ -111,7 +111,7 @@
   },
   "SGN_PQC_ow_data": {
     "285834": {
-      "cena": 2450,
+      "cena": 2250,
       "nazwa": "Ho Chi Minh / Sajgon",
       "data": "28.12.2026",
       "flight": "Ho Chi Minh / Sajgon KTW - SGN 28/12/2026"
