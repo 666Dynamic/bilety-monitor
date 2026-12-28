@@ -1,10 +1,10 @@
 {
   "POP_rt_data": {
-    "290037": {
-      "cena": 3499,
+    "290041": {
+      "cena": 4499,
       "nazwa": "Puerto Plata",
-      "data": "28.12.2026",
-      "flight": "Puerto Plata WAW - POP 28/12/2026"
+      "data": "04.01.2027",
+      "flight": "Puerto Plata WAW - POP 04/01/2027"
     }
   },
   "POP_ow_data": {
@@ -58,19 +58,19 @@
   },
   "CMB_ow_data": {},
   "ZNZ_rt_data": {
-    "287118": {
+    "306033": {
       "cena": 4199,
       "nazwa": "Zanzibar",
       "data": "27.01.2027",
-      "flight": "Zanzibar POZ - ZNZ 27/01/2027"
+      "flight": "Zanzibar WRO - ZNZ 27/01/2027"
     }
   },
   "ZNZ_ow_data": {
-    "305994": {
-      "cena": 1499,
+    "287024": {
+      "cena": 2299,
       "nazwa": "Zanzibar",
-      "data": "30.12.2026",
-      "flight": "Zanzibar WRO - ZNZ 30/12/2026"
+      "data": "13.01.2027",
+      "flight": "Zanzibar WAW - ZNZ 13/01/2027"
     }
   },
   "BKK_HKT_rt_data": {
@@ -96,25 +96,19 @@
     }
   },
   "SGN_PQC_rt_data": {
-    "287551": {
+    "287543": {
       "cena": 3899,
       "nazwa": "Phu Quoc",
-      "data": "14.03.2027",
-      "flight": "Phu Quoc POZ - PQC 14/03/2027"
+      "data": "28.02.2027",
+      "flight": "Phu Quoc POZ - PQC 28/02/2027"
     }
   },
   "SGN_PQC_ow_data": {
-    "285834": {
-      "cena": 1749,
-      "nazwa": "Ho Chi Minh / Sajgon",
-      "data": "28.12.2026",
-      "flight": "Ho Chi Minh / Sajgon KTW - SGN 28/12/2026"
-    },
-    "287510": {
+    "287530": {
       "cena": 3899,
       "nazwa": "Phu Quoc",
-      "data": "03.01.2027",
-      "flight": "Phu Quoc POZ - PQC 03/01/2027"
+      "data": "07.02.2027",
+      "flight": "Phu Quoc POZ - PQC 07/02/2027"
     }
   },
   "PMV_rt_data": {},
