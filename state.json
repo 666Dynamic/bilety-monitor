@@ -1,7 +1,7 @@
 {
   "POP_rt_data": {
     "290041": {
-      "cena": 3949,
+      "cena": 3499,
       "nazwa": "Puerto Plata",
       "data": "04.01.2027",
       "flight": "Puerto Plata WAW - POP 04/01/2027"
@@ -18,8 +18,8 @@
   "LIR_rt_data": {},
   "LIR_ow_data": {},
   "PEN_rt_data": {
-    "286308": {
-      "cena": 3049,
+    "286309": {
+      "cena": 2599,
       "nazwa": "Penang",
       "data": "06.01.2027",
       "flight": "Penang WAW - PEN 06/01/2027"
@@ -65,11 +65,11 @@
     }
   },
   "ZNZ_rt_data": {
-    "287118": {
+    "287033": {
       "cena": 4199,
       "nazwa": "Zanzibar",
       "data": "27.01.2027",
-      "flight": "Zanzibar POZ - ZNZ 27/01/2027"
+      "flight": "Zanzibar WAW - ZNZ 27/01/2027"
     }
   },
   "ZNZ_ow_data": {
@@ -81,17 +81,17 @@
     }
   },
   "BKK_HKT_rt_data": {
-    "288004": {
-      "cena": 3599,
-      "nazwa": "Bangkok",
-      "data": "26.02.2027",
-      "flight": "Bangkok POZ - BKK 26/02/2027"
-    },
-    "285734": {
-      "cena": 4049,
+    "285733": {
+      "cena": 2100,
       "nazwa": "Phuket",
       "data": "01.01.2027",
       "flight": "Phuket KTW - HKT 01/01/2027"
+    },
+    "300949": {
+      "cena": 2999,
+      "nazwa": "Bangkok",
+      "data": "03.01.2027",
+      "flight": "Bangkok WAW - BKK 03/01/2027"
     }
   },
   "BKK_HKT_ow_data": {
@@ -103,11 +103,11 @@
     }
   },
   "SGN_PQC_rt_data": {
-    "287511": {
+    "287515": {
       "cena": 3499,
       "nazwa": "Phu Quoc",
-      "data": "03.01.2027",
-      "flight": "Phu Quoc POZ - PQC 03/01/2027"
+      "data": "10.01.2027",
+      "flight": "Phu Quoc POZ - PQC 10/01/2027"
     }
   },
   "SGN_PQC_ow_data": {
