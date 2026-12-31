@@ -27,11 +27,11 @@
   },
   "PEN_ow_data": {},
   "CUN_PVR_rt_data": {
-    "283712": {
-      "cena": 1999,
+    "283713": {
+      "cena": 2799,
       "nazwa": "Puerto Vallarta",
-      "data": "31.12.2026",
-      "flight": "Puerto Vallarta KTW - PVR 31/12/2026"
+      "data": "07.01.2027",
+      "flight": "Puerto Vallarta KTW - PVR 07/01/2027"
     },
     "288535": {
       "cena": 5799,
@@ -65,11 +65,11 @@
     }
   },
   "ZNZ_rt_data": {
-    "287033": {
+    "287118": {
       "cena": 4199,
       "nazwa": "Zanzibar",
       "data": "27.01.2027",
-      "flight": "Zanzibar WAW - ZNZ 27/01/2027"
+      "flight": "Zanzibar POZ - ZNZ 27/01/2027"
     }
   },
   "ZNZ_ow_data": {
@@ -111,11 +111,11 @@
     }
   },
   "SGN_PQC_ow_data": {
-    "287591": {
-      "cena": 1999,
+    "287431": {
+      "cena": 3799,
       "nazwa": "Phu Quoc",
-      "data": "31.12.2026",
-      "flight": "Phu Quoc WAW - PQC 31/12/2026"
+      "data": "04.01.2027",
+      "flight": "Phu Quoc KTW - PQC 04/01/2027"
     }
   },
   "PMV_rt_data": {},
