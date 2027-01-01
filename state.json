@@ -18,8 +18,8 @@
   "LIR_rt_data": {},
   "LIR_ow_data": {},
   "PEN_rt_data": {
-    "286308": {
-      "cena": 3149,
+    "286309": {
+      "cena": 2799,
       "nazwa": "Penang",
       "data": "06.01.2027",
       "flight": "Penang WAW - PEN 06/01/2027"
@@ -104,7 +104,7 @@
   },
   "SGN_PQC_rt_data": {
     "287853": {
-      "cena": 2799,
+      "cena": 2849,
       "nazwa": "Phu Quoc",
       "data": "04.01.2027",
       "flight": "Phu Quoc KTW - PQC 04/01/2027"
