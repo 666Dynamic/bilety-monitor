@@ -65,11 +65,11 @@
     }
   },
   "ZNZ_rt_data": {
-    "306033": {
+    "287033": {
       "cena": 4199,
       "nazwa": "Zanzibar",
       "data": "27.01.2027",
-      "flight": "Zanzibar WRO - ZNZ 27/01/2027"
+      "flight": "Zanzibar WAW - ZNZ 27/01/2027"
     }
   },
   "ZNZ_ow_data": {
@@ -103,11 +103,11 @@
     }
   },
   "SGN_PQC_rt_data": {
-    "287853": {
-      "cena": 2849,
+    "287515": {
+      "cena": 3499,
       "nazwa": "Phu Quoc",
-      "data": "04.01.2027",
-      "flight": "Phu Quoc KTW - PQC 04/01/2027"
+      "data": "10.01.2027",
+      "flight": "Phu Quoc POZ - PQC 10/01/2027"
     }
   },
   "SGN_PQC_ow_data": {
